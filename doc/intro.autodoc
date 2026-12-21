@@ -1,0 +1,15 @@
+@Chapter Introduction
+
+&SubSemi; enumerates the subsemigroups of a semigroup, decides isomorphism
+of semigroups and constructs embeddings. Its algorithms compute with every
+element of a semigroup, so they apply only to small semigroups.
+
+The package was written to enumerate the transformation semigroups of
+degree up to 4, and later extended to other diagram semigroups. The
+algorithms are described in the preprints
+<URL Text="On Enumerating Transformation Semigroups">https://arxiv.org/abs/1403.0274</URL>
+and
+<URL Text="Finite Diagram Semigroups: Extending the Computational Horizon">https://arxiv.org/abs/1502.07150</URL>.
+
+The code is experimental. This manual does not document its functions;
+the source files carry comments.
