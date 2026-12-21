@@ -19,7 +19,9 @@ jobs:
   # The CI test job
   test:
     name: ${{ matrix.gap-version }}
-    runs-on: ubuntu-latest
+    # GCC 15 on ubuntu-26.04 cannot build the libsemigroups 2.7.3 bundled
+    # with the semigroups package of GAP 4.14.0
+    runs-on: ${{ matrix.gap-version == 'minimal' && 'ubuntu-24.04' || 'ubuntu-latest' }}
     strategy:
       fail-fast: false
       matrix:
