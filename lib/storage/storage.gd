@@ -26,7 +26,7 @@ DeclareOperation("Store",[IsStorage,IsObject]);
 ##  <ManSection><Heading>Retrieving elements</Heading>
 ##   <Func Name="Retrieve" Arg="storage"/>
 ##    <Description>
-##    Retrieves the  next element according to some rules (LIFO for queus, FIFO for stacks).    
+##    Retrieves the  next element according to some rules (LIFO for queues, FIFO for stacks).    
 ##   </Description>
 ##  </ManSection>
 ## <#/GAPDoc>

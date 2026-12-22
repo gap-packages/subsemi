@@ -88,7 +88,7 @@
 
 ## 0.64 (2016-01-09)
 
-- FileSubsemigroups rewritten, especially the isomorphism and anti-isomorphim checks.
+- FileSubsemigroups rewritten, especially the isomorphism and anti-isomorphism checks.
 
 ## 0.63 (2016-01-07)
 
@@ -128,7 +128,7 @@
 
 ## 0.54 (2015-12-20)
 
-- CLOSED BRANCH! Major architectural change: closure algorithms work on lists only, and blists are only used for storage. (It turns out that plain lists are lot slower.)
+- CLOSED BRANCH! Major architectural change: closure algorithms work on lists only, and blists are only used for storage. (It turns out that plain lists are a lot slower.)
 
 ## 0.53 (2015-12-18)
 
@@ -136,7 +136,7 @@
 
 ## 0.52 (2015-12-16)
 
-- AutGrpOfMulTab added. Removing unused code from filing. GAP 4.8 is now a dependence.
+- AutGrpOfMulTab added. Removing unused code from filing. GAP 4.8 is now a dependency.
 
 ## 0.51 (2015-12-08)
 
@@ -152,7 +152,7 @@
 
 ## 0.48 (2015-11-24)
 
-- Fixes for isomorphism functions. File reanming: isomorphism -> embedding.
+- Fixes for isomorphism functions. File renaming: isomorphism -> embedding.
 
 ## 0.47 (2015-11-24)
 

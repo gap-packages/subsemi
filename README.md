@@ -1,7 +1,7 @@
 [![Code Coverage](https://codecov.io/github/gap-packages/subsemi/coverage.svg?branch=blist&token=)](https://codecov.io/gh/gap-packages/subsemi)
 # SubSemi
 
-GAP package for enumerating subsemigroups of semigroup, deciding isomorphisms
+GAP package for enumerating subsemigroups of semigroups, deciding isomorphisms
 and constructing embeddings. The algorithms assume that the elements of the
 semigroups can be fully calculated, therefore their applicability is limited
 to relatively small semigroups.
